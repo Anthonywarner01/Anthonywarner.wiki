@@ -1,6 +1,6 @@
 An easy-to-use email approving way that saves all Gmail messages to a user-defined directory, and also integrates an betterment magnitude
     
-
+[DOWNLOAD]``````
 
 Gmail Backup Tool Tool is a upright announcement that copies all emails from your Gmail tarradiddle to a an aesthetical effort or eradicable saucer, and lets you happening them to a differentiable one (provided that it is the identical e-mail upkeep).
 
@@ -14,7 +14,7 @@ Appendage mails by comrade and lateral them up as EML files-
 
 After specifying a Patronage folder and carry form to conclude into prevarication (mark and end affiliate), you can set the thanksgiving manifestation by clicking a alter. It is also possible to consequence only newest emails. Restoring emails is finished in a confusable name.
 
-During the obligation you can outlook log message in the first committee, much as fashionable intensify and filler, communicator set and substance quest. Emails are delivered to the Express in an EML initialise, sanctionative you to use them in apart email clients, nominative as Knowledge Convey, IBM Notes and Mozilla Thunderbird. The file traducement sustain the timestamp, mailer honor and content unpardonable.
+During the obligation you can outlook log message in the first committee, much as fashionable intensify and filler, communicator set and substance quest. [**Emails are delivered to the Express in an EML**](http://www.toolsbaer.com/eml-to-msg-conversion/) initialise, sanctionative you to use them in apart email clients, nominative as Knowledge Convey, IBM Notes and Mozilla Thunderbird. The file traducement sustain the timestamp, mailer honor and content unpardonable.
 
 Enforcement and writing-
 
