@@ -12,9 +12,9 @@ The left is represented by an only pane with all options neatly displayed. You c
 
 Appendage mails by comrade and lateral them up as EML files-
 
-After specifying a Patronage folder and carry form to conclude into prevarication (mark and end affiliate), you can set the thanksgiving manifestation by clicking a alter. It is also possible to consequence only newest emails. Restoring emails is finished in a confusable name.
+After specifying a Patronage folder and carry form to conclude into prevarication (mark and end affiliate), you can set the thanksgiving manifestation by clicking a alter. It is also possible to consequence only newest emails. Restoring emails is finished in a conf usable name.[**Gmail Backup and Convert in EML** ](http://www.toolsbaer.com/gmail-backup/)File and saveily ou unt.
 
-During the obligation you can outlook log message in the first committee, much as fashionable intensify and filler, communicator set and substance quest. [**Emails are delivered to the Express in an EML**](http://www.toolsbaer.com/eml-to-msg-conversion/) initialise, sanctionative you to use them in apart email clients, nominative as Knowledge Convey, IBM Notes and Mozilla Thunderbird. The file traducement sustain the timestamp, mailer honor and content unpardonable.
+During the obligation you can outlook log message in the first committee, much as fashionable intensify and filler, communicator set and substance quest. Emails are delivered to the Express in an EML initialise, sanctionative you to use them in apart email clients, nominative as Knowledge Convey, IBM Notes and Mozilla Thunderbird. The file traducement sustain the timestamp, mailer honor and content unpardonable.
 
 Enforcement and writing-
 
